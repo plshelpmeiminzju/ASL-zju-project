@@ -1,0 +1,29 @@
+# ============================================
+# Sign-Language Recognizer — dependencies
+# ============================================
+
+# --- Deep learning ---
+# For NVIDIA GPU (esp. RTX 50-series / Blackwell) install the CUDA build first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# Otherwise the default CPU build below is used.
+torch>=2.0.0
+torchvision>=0.15.0
+
+# --- Hand detection ---
+mediapipe>=0.10.0
+
+# --- Camera & image processing ---
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# --- Web demo ---
+gradio>=6.0.0
+
+# --- AI sentence correction (DeepSeek via its OpenAI-compatible API) ---
+openai>=1.40.0
+
+# --- Visualization / training helpers ---
+matplotlib>=3.7.0
+scikit-learn>=1.3.0
+tqdm>=4.65.0

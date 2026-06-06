@@ -1,0 +1,37 @@
+# ===== Large source archives / data (never commit) =====
+*.zip
+_wheels/
+
+# MediaPipe hand model — auto-downloaded on first run
+hand_landmarker.task
+
+# Datasets (large image folders)
+dataset/
+dataset_custom/
+testset/
+testset_raw/
+testset_roboflow/
+debug_frames/
+
+# ===== Model checkpoints — keep only the working model =====
+checkpoints/*.pth
+!checkpoints/best_model.pth
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# ===== Editor / OS / local =====
+.vscode/
+.idea/
+.claude/
+.DS_Store
+nohup.out
+screenshot_*.jpg
+*.mp4
+
+# scratch montages (_raw_check.png, _rf_check.png, etc.)
+_*.png
